@@ -1,0 +1,11 @@
+n = float(input("Number kudu: "))
+print("Square:", n ** 2)
+print("Cube:", n ** 3)
+s = input("Sentence kudu: ")
+print("UPPER:", s.upper())
+print("lower:", s.lower())
+print("Title:", s.title())s = input("Text kudu: ")
+ch = input("Letter to count: ")
+print(f"'{ch}' appears {s.count(ch)} times.")person = ("Karthik", 22, "Puducherry")
+name, age, city = person
+print(f"{name} is {age} years old from {city}.")
